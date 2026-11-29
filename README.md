@@ -24,7 +24,7 @@ I'm a student building **Full-Stack** Web Applications, and moving along with **
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Datastar-0F172A?style=for-the-badge&logo=datastar&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Datastar-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI+PHBhdGggZD0iTTEyIDFMMTQuOCA5LjJMMjMgMTJMMTQuOCAxNC44TDEyIDIzTDkuMiAxNC44TDEgMTJMOS4yIDkuMkwxMiAxWiIvPjxwYXRoIGQ9Ik0xMiA1TDEzLjYgMTAuNEwxOSAxMkwxMy42IDEzLjZMMTIgMTlMMTAuNCAxMy42TDUgMTJMMTAuNCAxMC40TDEyIDVaIiBmaWxsPSIjN0REMyVDIiB0cmFuc2Zvcm09InJvdGF0ZSg0NSAxMiAxMikiLz48L3N2Zz4=" />
   <img src="https://img.shields.io/badge/Nunjucks-1C4913?style=for-the-badge&logo=nunjucks&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" />
