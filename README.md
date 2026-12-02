@@ -28,8 +28,10 @@ I'm a student building **Full-Stack** Web Applications, and moving along with **
   <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=black" />
   <img src="https://img.shields.io/badge/Nunjucks-1C4913?style=for-the-badge&logo=nunjucks&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Basecoat_UI-111827?style=for-the-badge&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Penguin_UI-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI+PHBhdGggZD0iTTEyIDJjLTIuOCAwLTUgMi4yLTUgNXYxLjZsLTEuOCAxLjhjLS43LjctLjcgMS44IDAgMi41bDEuMSAxLjFDMy44IDE1LjUgMyAxNy4yIDMgMTl2MWg0djJoMTJ2LTJoLTF2LTEuOGMwLTEuOC0uOC0zLjUtMi4yLTQuN2wxLjEtMS4xYy43LS43LjctMS44IDAtMi41TDE3IDcuMlY3YzAtMi44LTIuMi01LTUtNXptMCAyLjVjMS40IDAgMi41IDEuMSAyLjUgMi41cy0xLjEgMi41LTIuNSAyLjUtMi41LTEuMS0yLjUtMi41IDEuMS0yLjUgMi41LTIuNXptMCA2LjVjMi4yIDAgNCAxLjggNCA0djQuNUg4VjE1YzAtMi4yIDEuOC00IDQtNHoiLz48L3N2Zz4=" />
   <img src="https://img.shields.io/badge/Apache_ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lucide_Icons-F56565?style=for-the-badge&logo=lucide&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" />
   <img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white" />
