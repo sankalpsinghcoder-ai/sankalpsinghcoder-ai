@@ -83,11 +83,16 @@ I'm a student building **Full-Stack** Web Applications, and moving along with **
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats-tau-sage-40.vercel.app/api/top-langs/?username=sankalpsinghcoder-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-  &nbsp;&nbsp;
-  <img src="https://streak-stats.demolab.com/?user=sankalpsinghcoder-ai&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
-</p>
+<table align="center">
+  <tr>
+    <td valign="middle" width="60%">
+      <img src="https://streak-stats.demolab.com/?user=sankalpsinghcoder-ai&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
+    </td>
+    <td valign="middle" width="40%">
+      <img src="https://github-readme-stats-tau-sage-40.vercel.app/api/top-langs/?username=sankalpsinghcoder-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
