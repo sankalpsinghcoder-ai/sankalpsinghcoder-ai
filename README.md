@@ -14,3 +14,7 @@ I'm a student building **Full-Stack** Web Applications, and moving along with **
 - Studying web application security
 - Learning IT infrastructure, structured cabling, and data center operations
 - Experienced in keyword research and SEO/GEO/AEO
+
+---
+
+<img align="middle" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTlhemwxcHl1ajdkMjd3YjZxM3pmbm0yM2FxZGZybGRpODdpbzd3aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5oWpOD8Thsmo8/giphy.gif" width="100">
