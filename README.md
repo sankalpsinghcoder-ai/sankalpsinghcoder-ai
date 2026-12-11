@@ -49,6 +49,9 @@ I'm a student building **Full-Stack** Web Applications, and moving along with **
   <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/cURL-073551?style=for-the-badge&logo=curl&logoColor=white" />
+  <img src="https://img.shields.io/badge/Commander.js-1E293B?style=for-the-badge&logo=gnubash&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Execa-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=84CC16" />
+  <img src="https://img.shields.io/badge/cli--table3-0F172A?style=for-the-badge&logo=gnubash&logoColor=2DD4BF" />
   <img src="https://img.shields.io/badge/Arquero-4F46E5?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
