@@ -17,4 +17,9 @@ I'm a student building **Full-Stack** Web Applications, and moving along with **
 
 ---
 
-<img align="middle" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTlhemwxcHl1ajdkMjd3YjZxM3pmbm0yM2FxZGZybGRpODdpbzd3aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5oWpOD8Thsmo8/giphy.gif" width="100">
+<a href="https://ascii.rest/banner/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/CodeDrunkards.dark.svg?effect=type&speed=slow&font=mixed&shadow=ascii&tagline=Building%20Full%20Stack%20Web%20App%20and%20Web%20AppSec&art=javascript">
+    <img alt="CodeDrunkards: Building Full Stack Web App and Web AppSec" src="https://ascii.rest/banner/CodeDrunkards.svg?effect=type&speed=slow&font=mixed&shadow=ascii&tagline=Building%20Full%20Stack%20Web%20App%20and%20Web%20AppSec&art=javascript">
+  </picture>
+</a>
