@@ -4,14 +4,13 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size35&pause=1000&color=E8A020&center=true&vCenter=true&width=900&lines=Full-Stack+Web+Developer+%7C+App+Security+%7C+IT+Infrastructure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size35&pause=1000&color=E8A020&center=true&vCenter=true&width=900&lines=Full-Stack+Web+Developer+%7C+Cybersecurity+%7C+IT+Infrastructure" alt="Typing SVG" />
 </p>
 
-I'm a student building **Full-Stack** Web Applications, and moving along with **Application Security** (because of AI-driven attacks) and **IT Infrastructure Engineering.** I have a year of hands-on experience in SEO and keyword research so that what I build actually gets found. (If you are good at building, you should be good at distribution too.)
+I'm a student building **Full-Stack** Web Applications, and moving along with **Cybersecurity** (because of AI-driven attacks) and **IT Infrastructure Engineering.** I have a year of hands-on experience in SEO and keyword research so that what I build actually gets found. (If you are good at building, you should be good at distribution too.)
 
 - Building full-stack web apps and improving development workflows to ship solid, low-bug web apps (not that AI-Slop)
-- Specializing in and mastering JavaScript
-- Studying web application security
+- Studying Cybersecurity
 - Learning IT infrastructure, structured cabling, and data center operations
 - Experienced in keyword research and SEO/GEO/AEO
 
@@ -20,8 +19,8 @@ I'm a student building **Full-Stack** Web Applications, and moving along with **
 <p align="center">
   <a href="https://ascii.rest/banner/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/CodeDrunkards.dark.svg?effect=type&speed=slow&font=mixed&shadow=ascii&tagline=Full-Stack%20Web%20Dev%20%7C%20WebApp%20Security%20%7C%20IT%20Infrastructure&art=javascript">
-      <img alt="CodeDrunkards: Full-Stack Web Dev | WebApp Security | IT Infrastructure" src="https://ascii.rest/banner/CodeDrunkards.svg?effect=type&speed=slow&font=mixed&shadow=ascii&tagline=Full-Stack%20Web%20Dev%20%7C%20WebApp%20Security%20%7C%20IT%20Infrastructure&art=javascript">
+      <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/CodeDrunkards.dark.svg?font=mixed&shadow=heavy&fill=block&tagline=Full-Stack%20Web%20Dev%20%7C%20Cybersecurity%20%7C%20IT%20Infrastructure&size=l&bg=f6f8fa">
+      <img alt="CodeDrunkards: Full-Stack Web Dev | Cybersecurity | IT Infrastructure" src="https://ascii.rest/banner/CodeDrunkards.svg?font=mixed&shadow=heavy&fill=block&tagline=Full-Stack%20Web%20Dev%20%7C%20Cybersecurity%20%7C%20IT%20Infrastructure&size=l&bg=f6f8fa">
     </picture>
   </a>
 </p>
