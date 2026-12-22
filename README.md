@@ -4,24 +4,23 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E8A020&center=true&vCenter=true&width=1000&lines=Data+%26+Data+Privacy+Engineer+%7C+Data+Science+%7C+Networking" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E8A020&center=true&vCenter=true&width=1000&lines=Privacy+Engineer+%7C+Data+Engineer+%7C+Data+Science" alt="Typing SVG" />
 </p>
 
-I'm a student focused on **Data Engineering**, **Data Privacy**, **Data Science**, and **Networking**. I also bring a year of hands-on experience in backend development and security, SEO and keyword research.
+I'm a student focused on **Data Engineering**, **Privacy Engineering** and **Data Science**. I also bring a year of hands-on experience in backend development and security, SEO, keyword research and agentic AI.
 
 - Building data privacy & governance practices
 - Learning calculus, statistics & probability
-- 
-- Studying computer networking, structured cabling, and data center operations
-- Experienced in keyword research and SEO/GEO/AEO
+- Applying data science in retail and finance domains
+- Experienced in backend development & security, keyword research, SEO/GEO/AEO and agentic AI
 
 ---
 
 <p align="center">
   <a href="https://ascii.rest/banner/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/DataDrunkard.dark.svg?font=mixed&shadow=heavy&tagline=Data%20Engineer%20and%20Privacy%20%7C%20Data%20Science%20%7C%20Networking&size=l&bg=f6f8fa">
-      <img alt="DataDrunkard: Data Engineer and Privacy | Data Science | Networking" src="https://ascii.rest/banner/DataDrunkard.svg?font=mixed&shadow=heavy&tagline=Data%20Engineer%20and%20Privacy%20%7C%20Data%20Science%20%7C%20Networking&size=l&bg=f6f8fa">
+      <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/DataDrunkard.dark.svg?font=mixed&shadow=heavy&tagline=Privacy%20Engineer%20%7C%20Data%20Engineer%20%7C%20Data%20Science&size=l&bg=f6f8fa">
+      <img alt="DataDrunkard: Privacy Engineer | Data Engineer | Data Science" src="https://ascii.rest/banner/DataDrunkard.svg?font=mixed&shadow=heavy&tagline=Privacy%20Engineer%20%7C%20Data%20Engineer%20%7C%20Data%20Science&size=l&bg=f6f8fa">
     </picture>
   </a>
 </p>
