@@ -4,14 +4,15 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size35&pause=1000&color=E8A020&center=true&vCenter=true&width=900&lines=Full-Stack+Web+Developer+%7C+Cybersecurity+%7C+IT+Infrastructure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&pause=1000&color=E8A020&center=true&vCenter=true&width=900&lines=Data+%26+Data+Privacy+Engineer+%7C+Data+Science+%7C+Networking" alt="Typing SVG" />
 </p>
 
-I'm a student building **Full-Stack** Web Applications, and moving along with **Cybersecurity** (because of AI-driven attacks) and **IT Infrastructure Engineering.** I have a year of hands-on experience in SEO and keyword research so that what I build actually gets found. (If you are good at building, you should be good at distribution too.)
+I'm a student focused on **Data Engineering**, **Data Privacy**, **Data Science**, and **Networking**—designing reliable pipelines, privacy-preserving systems, and resilient network topologies. I also bring a year of hands-on experience in SEO and keyword research so that data products, documentation, and technical tools actually reach their audience.
 
-- Building full-stack web apps and improving development workflows to ship solid, low-bug web apps (not that AI-Slop)
-- Studying Cybersecurity
-- Learning IT infrastructure, structured cabling, and data center operations
+- Architecting clean, reproducible data pipelines and analytical workflows (zero AI-slop)
+- Building data privacy & governance practices—minimizing exposure, enforcing access boundaries, and protecting telemetry
+- Applying data science & statistical modeling to turn raw logs and datasets into measurable signals
+- Studying computer networking, traffic inspection, structured cabling, and data center operations
 - Experienced in keyword research and SEO/GEO/AEO
 
 ---
