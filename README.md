@@ -20,7 +20,7 @@ I'm a student building **Full-Stack** Web Applications, and moving along with **
   <a href="https://ascii.rest/banner/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/CodeDrunkards.dark.svg?font=mixed&shadow=heavy&fill=block&tagline=Full-Stack%20Web%20Dev%20%7C%20Cybersecurity%20%7C%20IT%20Infrastructure&size=l&bg=f6f8fa">
-      <img alt="CodeDrunkards: Full-Stack Web Dev | Cybersecurity | IT Infrastructure" src="https://ascii.rest/banner/CodeDrunkards.svg?font=mixed&shadow=heavy&fill=block&tagline=Full-Stack%20Web%20Dev%20%7C%20Cybersecurity%20%7C%20IT%20Infrastructure&size=l&bg=f6f8fa">
+      <img alt="CodeDrunkards: Full-Stack Web Dev" src="https://ascii.rest/banner/CodeDrunkards.svg?font=mixed&shadow=heavy&fill=block&tagline=Full-Stack%20Web%20Dev%20%7C%20Cybersecurity%20%7C%20IT%20Infrastructure&size=l&bg=f6f8fa">
     </picture>
   </a>
 </p>
